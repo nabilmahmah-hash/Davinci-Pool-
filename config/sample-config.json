@@ -1,0 +1,45 @@
+{
+  "appName": "DAVINCI POOL",
+  "language": "fr",
+  "tables": [
+    {
+      "id": 1,
+      "name": "Snooker Grand 1",
+      "type": "snooker_grand"
+    },
+    {
+      "id": 2,
+      "name": "Snooker Grand 2",
+      "type": "snooker_grand"
+    },
+    {
+      "id": 3,
+      "name": "Snooker Mini 1",
+      "type": "snooker_mini"
+    },
+    {
+      "id": 4,
+      "name": "Snooker Mini 2",
+      "type": "snooker_mini"
+    }
+  ],
+  "pricing": {
+    "snooker_grand": {
+      "type": "per_minute",
+      "rate": 0.5833,
+      "display": "35 DH/heure"
+    },
+    "snooker_mini": {
+      "type": "per_minute",
+      "rate": 0.4167,
+      "display": "25 DH/heure"
+    }
+  },
+  "autoSave": {
+    "enabled": true,
+    "intervalMinutes": 30
+  },
+  "currency": "DH",
+  "timeFormat": "24h",
+  "dateFormat": "DD/MM/YYYY"
+}
